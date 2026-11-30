@@ -53,7 +53,7 @@
       "typedRoutes": false
     },
     "extra": {
-      "feedUrl": ""
+      "feedUrl": "https://raw.githubusercontent.com/atif143/runpk-events/main/pipeline/data/events.json"
     }
   }
 }
