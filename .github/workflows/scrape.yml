@@ -1,0 +1,44 @@
+# Scrapes all sources every 6 hours and commits the fresh feed to this repo.
+# The app reads it from:
+#   https://raw.githubusercontent.com/<user>/<repo>/main/pipeline/data/events.json
+# so the installed APK gets live data even when your PC is off. No other setup needed.
+name: Scrape running events
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scrape
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: pipeline/package-lock.json
+      - name: Install
+        working-directory: pipeline
+        run: npm ci
+      - name: Scrape
+        working-directory: pipeline
+        run: npm run scrape
+      - name: Commit fresh feed
+        run: |
+          git config user.name "runpk-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pipeline/data/events.json app/assets/events.json
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Update events feed $(date -u +'%Y-%m-%d %H:%M UTC') [skip ci]"
+          git pull --rebase --autostash
+          git push

@@ -1,0 +1,59 @@
+{
+  "expo": {
+    "name": "RunPK",
+    "slug": "runpk-events",
+    "version": "1.0.0",
+    "scheme": "runpk",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#01411C"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.runpk.events"
+    },
+    "android": {
+      "package": "com.runpk.events",
+      "adaptiveIcon": {
+        "backgroundColor": "#01411C",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-web-browser",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 180,
+          "backgroundColor": "#01411C"
+        }
+      ],
+      "expo-font",
+      [
+        "expo-notifications",
+        {
+          "color": "#0B8F4D",
+          "icon": "./assets/notification-icon.png"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": false
+    },
+    "extra": {
+      "feedUrl": ""
+    }
+  }
+}

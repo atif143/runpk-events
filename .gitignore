@@ -1,0 +1,9 @@
+node_modules/
+.claude/
+pipeline/data/*.log
+pipeline/data/partial.json
+pipeline/.cache/
+app/android/
+app/.expo/
+*.apk
+.env*.local
