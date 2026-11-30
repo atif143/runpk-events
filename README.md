@@ -98,12 +98,13 @@ Add a site: write a `{ id, name, run(ctx) }` object in `src/sources/pakistan.mjs
 
 ## 4. Live data everywhere (optional, free)
 
-For the installed APK to get live data when your PC is off:
+This is already set up. The repo is https://github.com/atif143/runpk-events.
 
-1. Push this folder to a GitHub repository.
-2. Repo **Settings → Pages → Source: GitHub Actions**.
-3. **Actions → Scrape running events → Run workflow**. It then runs every 6 hours.
-4. Put the feed address in `app/app.json` → `expo.extra.feedUrl`, e.g. `https://YOUR-USER.github.io/YOUR-REPO/events.json`, and rebuild the APK.
+- `.github/workflows/scrape.yml` runs every 6 hours on GitHub's servers. It scrapes every source and commits the new `pipeline/data/events.json`.
+- The app (`app/app.json` → `expo.extra.feedUrl`) reads it from:
+  `https://raw.githubusercontent.com/atif143/runpk-events/main/pipeline/data/events.json`
+- Run it right away: **Actions → Scrape running events → Run workflow**.
+- GitHub pauses scheduled workflows in repos with no activity for 60 days. The bot's own commits normally keep it active; if it ever pauses, click **Enable workflow** on the Actions page.
 
 The app tries, in order: your events server → the online feed → its last downloaded copy → the bundled copy.
 
@@ -111,7 +112,7 @@ The app tries, in order: your events server → the online feed → its last dow
 
 A ready APK is in the project root: **`RunPK.apk`**. Copy it to your phone and open it to install (allow "install unknown apps"). It's signed with the debug key, which is fine for personal use but not for the Play Store.
 
-**Live data in the APK:** the installed app can't auto-detect your PC the way Expo Go does. Open ⚙ → Events server and enter the address `npm run serve` prints (same Wi-Fi), or set up the online feed (section 4). Without either, it shows the copy of events bundled at build time.
+**Live data in the APK:** the APK reads the GitHub feed (section 4), so it's live anywhere with internet. Pull down to refresh. If your PC server is running, you can also enter its address in ⚙ → Events server and use **Scrape all sources now**.
 
 To rebuild (about 15–20 min). Windows has a 260-character path limit that breaks native C++ builds inside `D:\Running Events App\...`, so build from a short-path copy using CMake 3.31.6 (its ninja supports long paths; install once with `sdkmanager "cmake;3.31.6"`):
 
