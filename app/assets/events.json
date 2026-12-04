@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T07:10:20.440Z",
+  "generatedAt": "2026-12-04T07:53:16.724Z",
   "count": 272,
   "counts": {
     "pakistan": 9,
@@ -11,79 +11,79 @@
       "source": "Islamabad Run With Us",
       "ok": true,
       "events": 25,
-      "ms": 61657
+      "ms": 60198
     },
     {
       "source": "Sunday Marathon",
       "ok": true,
       "events": 3,
-      "ms": 7520
+      "ms": 6708
     },
     {
       "source": "Finishers",
       "ok": true,
       "events": 1,
-      "ms": 4421
+      "ms": 4313
     },
     {
       "source": "Endorphins Running",
-      "ok": true,
-      "events": 9,
-      "ms": 46566
+      "ok": false,
+      "error": "HTTP 503 for https://endorphinsrunning.com/sitemap-races.xml",
+      "ms": 60239
     },
     {
       "source": "AllEvents",
       "ok": true,
       "events": 4,
-      "ms": 34387
+      "ms": 34245
     },
     {
       "source": "Lahore Marathon (official)",
       "ok": true,
       "events": 1,
-      "ms": 3053
+      "ms": 3362
     },
     {
       "source": "Karachi Marathon (official)",
       "ok": true,
       "events": 1,
-      "ms": 5106
+      "ms": 5606
     },
     {
       "source": "The Conqueror",
       "ok": true,
       "events": 23,
-      "ms": 46968
+      "ms": 46802
     },
     {
       "source": "Pacer Virtual Races",
       "ok": true,
       "events": 60,
-      "ms": 4629
+      "ms": 4708
     },
     {
       "source": "Virtual Run Events",
       "ok": true,
       "events": 60,
-      "ms": 2933
+      "ms": 3023
     },
     {
       "source": "World Run",
       "ok": true,
       "events": 1,
-      "ms": 378
+      "ms": 289
     },
     {
       "source": "RunSignup",
       "ok": true,
       "events": 120,
-      "ms": 10884
+      "ms": 8722
     }
   ],
   "http": {
-    "requests": 118,
+    "requests": 96,
     "blocked": 0,
-    "failed": 0
+    "failed": 1
   },
   "events": [
     {
@@ -127,7 +127,7 @@
           "url": "https://runsignup.com/Race/WI/Jefferson/WARHORSEtoHonorthePonyExpress"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "18159e9d8b29",
@@ -181,7 +181,7 @@
           "url": "https://runsignup.com/Race/NC/OceanIsleBeach/CoastalRaceChallenges"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "fd45acfb9c58",
@@ -230,7 +230,7 @@
           "url": "https://runsignup.com/Race/NC/OceanIsleBeach/GreatAmericanRace"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "70ab8b89c3cc",
@@ -273,7 +273,7 @@
           "url": "https://runsignup.com/Race/WI/Jefferson/RELENTLESS100"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "173c5d843c51",
@@ -318,7 +318,7 @@
           "url": "https://runsignup.com/Race/CA/Anywhere/BeeKind"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "7dd7f15f3d13",
@@ -363,7 +363,7 @@
           "url": "https://runsignup.com/Race/CA/Anywhere/DogMom5K10K"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "45c6e90c7e36",
@@ -402,7 +402,7 @@
           "url": "https://runsignup.com/Race/CA/Anywhere/SlothRunningTeam"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "2e6bf3482e25",
@@ -447,7 +447,7 @@
           "url": "https://runsignup.com/Race/CA/Anywhere/SaveTheChubbyMermaids"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "b097b84798eb",
@@ -492,7 +492,7 @@
           "url": "https://runsignup.com/Race/CA/Anywhere/SaveTheSeaTurtles"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "9df268aa02f4",
@@ -535,7 +535,7 @@
           "url": "https://runsignup.com/Race/WI/Jefferson/WARHORSE100MileChallenge2021"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "20e0028fbe44",
@@ -580,7 +580,7 @@
           "url": "https://runsignup.com/Race/CA/Anywhere/AdventureAwaits"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "41a3711f7574",
@@ -623,7 +623,7 @@
           "url": "https://runsignup.com/Race/WI/Jefferson/2021RANGER100MileChallenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "9a1ab1519aa4",
@@ -666,7 +666,7 @@
           "url": "https://runsignup.com/Race/WI/Jefferson/2021CANTETINZA100"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "d0ca1ec9bbb7",
@@ -709,7 +709,7 @@
           "url": "https://runsignup.com/Race/WI/Jefferson/2021VALKYRIE100MileChallenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "ac322d3f67df",
@@ -755,7 +755,7 @@
           "url": "https://runsignup.com/Race/CA/Anywhere/SU2C5K10K"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "055c88966553",
@@ -794,7 +794,7 @@
           "url": "https://runsignup.com/Race/WI/Jefferson/MustangDiscoveryTrail5000MileChallenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "fb794ff90654",
@@ -838,7 +838,7 @@
           "url": "https://runsignup.com/Race/WI/Jefferson/2021ROSEBUD100MileChallenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "891c8623fadb",
@@ -883,7 +883,7 @@
           "url": "https://runsignup.com/Race/CA/Anywhere/MentalHealthMatters"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "92f48f44c546",
@@ -928,7 +928,7 @@
           "url": "https://runsignup.com/Race/CA/Anywhere/Believe"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "63e9d65b312a",
@@ -973,7 +973,7 @@
           "url": "https://runsignup.com/Race/CA/Anywhere/FaLaLaLaLlama"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "6f989ecd065e",
@@ -1016,7 +1016,7 @@
           "url": "https://runsignup.com/Race/WI/Jefferson/Starlight100"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "52ba028d2e3c",
@@ -1061,7 +1061,7 @@
           "url": "https://runsignup.com/Race/CA/Anywhere/TeamPink5K10K"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "68c223057bbb",
@@ -1107,7 +1107,7 @@
           "url": "https://runsignup.com/Race/CA/Anywhere/MemoriesMatter"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "1b597b839a73",
@@ -1152,7 +1152,7 @@
           "url": "https://runsignup.com/Race/CA/Anywhere/DontStopBelievin"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "751d775b351d",
@@ -1191,7 +1191,7 @@
           "url": "https://runsignup.com/Race/NY/Anywhere/TESTKIDSCHALLENGE"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "77448640f44c",
@@ -1234,7 +1234,7 @@
           "url": "https://runsignup.com/Race/WI/Jefferson/VALKYRIE100MileChallenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "f525bb57e2a9",
@@ -1279,7 +1279,7 @@
           "url": "https://runsignup.com/Race/CA/Anywhere/AutismAwareness"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "cd412a21deb3",
@@ -1322,7 +1322,7 @@
           "url": "https://runsignup.com/Race/WI/Jefferson/relentless2SoundofFreedom100"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "008769de82f0",
@@ -1365,7 +1365,7 @@
           "url": "https://runsignup.com/Race/WI/Jefferson/66ROUTEKickUpYourHeels2448MileChallenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "481547c8d8c1",
@@ -1408,7 +1408,7 @@
           "url": "https://runsignup.com/Race/WI/Jefferson/RANGER100"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "1856c2eb6716",
@@ -1453,7 +1453,7 @@
           "url": "https://runsignup.com/Race/CA/Anywhere/YouSeriousClark"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "25d42df33b82",
@@ -1498,7 +1498,7 @@
           "url": "https://runsignup.com/Race/CA/Anywhere/ToughAsAMother"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "32647ed85e4a",
@@ -1541,7 +1541,7 @@
           "url": "https://runsignup.com/Race/WI/Jefferson/TRAILBLAZER100"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "a6e9cc493662",
@@ -1581,7 +1581,7 @@
           "url": "https://runsignup.com/Race/DE/FenwickIsland/GreatVirtualBikeRaceAcrossTheStates"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "f4584878f708",
@@ -1630,7 +1630,7 @@
           "url": "https://runsignup.com/Race/OH/Cincinnati/TheGreatVirtualRaceAcrossTennessee1000K"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "2251553bf2f6",
@@ -1674,7 +1674,7 @@
           "url": "https://runsignup.com/Race/WI/Jefferson/ProtectServeShieldOfLoveChallenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "202c0dafd5ab",
@@ -1719,7 +1719,7 @@
           "url": "https://runsignup.com/Race/CA/Anywhere/ItsABeautClark"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "34bdc70daec6",
@@ -1766,7 +1766,7 @@
           "url": "https://runsignup.com/Race/FL/Anywhere/BeardMustacheDash"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "28af62dfe603",
@@ -1813,7 +1813,7 @@
           "url": "https://runsignup.com/Race/FL/Anywhere/BratDemure"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "5991266ac2c7",
@@ -1860,7 +1860,7 @@
           "url": "https://runsignup.com/Race/FL/Anywhere/MooDengPesto"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "93038ebce2d5",
@@ -1908,7 +1908,7 @@
           "url": "https://runsignup.com/Race/AK/Valdez/2025in2025"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "97c64a9a31b8",
@@ -1954,7 +1954,7 @@
           "url": "https://runsignup.com/Race/FL/Anywhere/StrollerGrandPrix"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "f9ce00fbe417",
@@ -2001,7 +2001,7 @@
           "url": "https://runsignup.com/Race/FL/Anywhere/SunshiteStateShufle"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "7f422644149d",
@@ -2046,7 +2046,7 @@
           "url": "https://runsignup.com/Race/MO/Ozark/TheOfficeVirtualRun"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "4edc90ab82c2",
@@ -2093,7 +2093,7 @@
           "url": "https://runsignup.com/Race/FL/Anywhere/WildernessWanderer"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "dd4d59191919",
@@ -2138,7 +2138,7 @@
           "url": "https://runsignup.com/Race/CA/Anywhere/GirlsWillBeGirls"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "271f51ddf640",
@@ -2181,7 +2181,7 @@
           "url": "https://runsignup.com/Race/WI/Jefferson/MistySLegacyCelebration"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "bae0f71d2a0d",
@@ -2224,7 +2224,7 @@
           "url": "https://runsignup.com/Race/WI/Jefferson/WILDFLOWERSWILDHORSES"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "c10b3a0c00e9",
@@ -2287,7 +2287,7 @@
           "url": "https://runsignup.com/Race/CT/Madison/FanthropyBackCatalog"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "76e387c94666",
@@ -2332,7 +2332,7 @@
           "url": "https://runsignup.com/Race/WI/Jefferson/SaddleSistersHealingWithHorses25"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "8d542d8fbf75",
@@ -2377,7 +2377,7 @@
           "url": "https://runsignup.com/Race/HI/Arlington/StepOutOfTheSlump5KForMentalWellness"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "610e89fd57f2",
@@ -2438,7 +2438,7 @@
           "url": "https://runsignup.com/Race/FL/Miami/Move4Hope"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "da45239cfe28",
@@ -2482,7 +2482,7 @@
           "url": "https://runsignup.com/Race/IL/KaneCounty/Log250"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "55af53a719fe",
@@ -2526,50 +2526,7 @@
           "url": "https://runsignup.com/Race/GA/Mcdonough/250MilesForAmericaSThBirthday"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
-    },
-    {
-      "id": "b965f6c7cd9f",
-      "name": "4Ks 4 4-H on the 4th",
-      "mode": "virtual",
-      "city": "Virtual",
-      "country": null,
-      "venue": null,
-      "startDate": "2026-01-01T12:00:00.000Z",
-      "endDate": "2026-12-03T12:00:00.000Z",
-      "distancesKm": [
-        4
-      ],
-      "distances": [
-        "4K"
-      ],
-      "fee": {
-        "min": 4,
-        "max": 4,
-        "currency": "USD",
-        "free": false
-      },
-      "isFree": false,
-      "deadline": null,
-      "registrationUrl": "https://runsignup.com/Race/GA/Athens/444onthe4th",
-      "website": null,
-      "medal": true,
-      "perks": [
-        "medal"
-      ],
-      "shipsToPakistan": "unknown",
-      "shippingNote": null,
-      "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-130026-1765059312.0034-0.bPnkRW.jpg",
-      "organizer": "RunSignup",
-      "description": "4Ks 4 4-H on the 4th 12 Races in 2026 A Clover Glove Miniseries Walk or run a 4K (2.48 miles) for 4-H on the 4th day of each month in 2026 (444 Races). The registration fee is $4 per race or $44.00 for all 12. All participants completing all 12 races will receive a 4-H neck medallion. Special awards will be mailed after December 4, 2026, to Overall, Youth (01-19), Betweens (20-39), Master, Grandma",
-      "status": "scheduled",
-      "sources": [
-        {
-          "name": "RunSignup",
-          "url": "https://runsignup.com/Race/GA/Athens/444onthe4th"
-        }
-      ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "2e9b4daa6c3a",
@@ -2617,7 +2574,7 @@
           "url": "https://runsignup.com/Race/FL/Anywhere/KForKauses"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "380db8e00283",
@@ -2661,7 +2618,7 @@
           "url": "https://runsignup.com/Race/VA/Anywhere/Americas250BirthdayChallenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "b108842443aa",
@@ -2706,7 +2663,7 @@
           "url": "https://runsignup.com/Race/FL/Epcot/1MileChallenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "59258b501928",
@@ -2745,7 +2702,7 @@
           "url": "https://runsignup.com/Race/GA/Mcdonough/globalrunningwalking2026"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "1065888d95c3",
@@ -2790,7 +2747,7 @@
           "url": "https://runsignup.com/Race/CA/Anywhere/CorksAreForQuitters"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "9984ce2b6249",
@@ -2836,7 +2793,7 @@
           "url": "https://runsignup.com/Race/MD/Anywhere/DobermanDay5k"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "eb01d6bdfb79",
@@ -2881,7 +2838,7 @@
           "url": "https://runsignup.com/Race/CA/Anywhere/EverythingIsFine"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "9a151b519203",
@@ -2937,7 +2894,7 @@
           "url": "https://runsignup.com/Race/NY/Anywhere/NYRemix2026"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "776696e7e0b9",
@@ -2982,7 +2939,7 @@
           "url": "https://runsignup.com/Race/FL/Anytown/R3Revolution"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "7f97e41f6414",
@@ -3029,7 +2986,7 @@
           "url": "https://runsignup.com/Race/WA/PortAngeles/RTPVirtualSeriesSets"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "450c11e474ab",
@@ -3081,7 +3038,7 @@
           "url": "https://runsignup.com/Race/GA/Mcdonough/FullArmorOfGodM5K10K"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "fb28bfb01454",
@@ -3134,7 +3091,7 @@
           "url": "https://runsignup.com/Race/GA/Mcdonough/CapyHappyBirthdayToMe"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "d2a59685b5db",
@@ -3180,7 +3137,7 @@
           "url": "https://runsignup.com/Race/NC/Anywhere/BlueRidgetoTheBeach2024"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "f2eaeee0cdca",
@@ -3225,7 +3182,7 @@
           "url": "https://runsignup.com/Race/LA/Shreveport/TheNextLoopVirtualEnduranceExperience"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "b43a4120ac5c",
@@ -3271,7 +3228,7 @@
           "url": "https://runsignup.com/Race/TX/Anywhere/AustintoAspenChallenge2022"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "64de6f9ebe99",
@@ -3317,7 +3274,7 @@
           "url": "https://runsignup.com/Race/MA/Anywhere/BarHarbortoBostonAnnualChallenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "33cbe53b79b4",
@@ -3363,7 +3320,7 @@
           "url": "https://runsignup.com/Race/NC/Anywhere/BeachtoBlueRidge2024"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "561501865275",
@@ -3409,7 +3366,7 @@
           "url": "https://runsignup.com/Race/WA/Anywhere/BendtoWhistlerAnnualChallenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "b7204cc0412a",
@@ -3455,7 +3412,7 @@
           "url": "https://runsignup.com/Race/MA/Anywhere/BostontoBarHarborAnnualChallenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "7aa1319d7f01",
@@ -3501,7 +3458,7 @@
           "url": "https://runsignup.com/Race/CA/Anywhere/MalibutoTahoeAnnualChallenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "29b03a24d4a4",
@@ -3547,7 +3504,7 @@
           "url": "https://runsignup.com/Race/NY/Anywhere/ManhattantoMontaukChallenge2022"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "44048dba353d",
@@ -3593,7 +3550,7 @@
           "url": "https://runsignup.com/Race/CA/Anywhere/TahoetoMalibuAnnualChallenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "0ebb993cbeec",
@@ -3639,7 +3596,7 @@
           "url": "https://runsignup.com/Race/WA/Anywhere/WhistlertoBendAnnualChallenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "027e059b2d22",
@@ -3684,7 +3641,7 @@
           "url": "https://runsignup.com/Race/CA/Anywhere/BigDill5K10K"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "ba9e3db041eb",
@@ -3744,7 +3701,7 @@
           "url": "https://runsignup.com/Race/FL/Miami/LotusFlowerRun"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "e56273dbf0c0",
@@ -3796,7 +3753,7 @@
           "url": "https://runsignup.com/Race/AK/Anchorage/RaceThroughAlaskaM5K10KBenefittingFeedingAmerica"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "4aad2c725e33",
@@ -3848,7 +3805,7 @@
           "url": "https://runsignup.com/Race/AZ/Phoenix/RaceThroughArizonaM5K10KNowOnly"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "b55f5f398be0",
@@ -3900,7 +3857,7 @@
           "url": "https://runsignup.com/Race/FL/Tampa/RaceThroughFloridaM5K10KNowOnly"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "9e9aa5a88de1",
@@ -3953,7 +3910,7 @@
           "url": "https://runsignup.com/Race/GA/Atlanta/RaceThroughGeorgiaM5K10KNowOnly"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "5514a1b19e51",
@@ -4005,7 +3962,7 @@
           "url": "https://runsignup.com/Race/AL/Mobile/RaceThroughHawaiiM5K10KNowOnly"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "b4626e6de3c7",
@@ -4057,7 +4014,7 @@
           "url": "https://runsignup.com/Race/ID/Boise/RaceThroughIdahoM5K10K"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "011b1ca0a4dc",
@@ -4109,7 +4066,7 @@
           "url": "https://runsignup.com/Race/IL/Chicago/RaceThroughIllinoisM5K10K"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "7927003d3c66",
@@ -4161,7 +4118,7 @@
           "url": "https://runsignup.com/Race/IA/DesMoines/RaceThroughIowaM5K10KBenefittingFeedingAmerica"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "16d917079312",
@@ -4213,7 +4170,7 @@
           "url": "https://runsignup.com/Race/KY/Louisville/RaceThroughKentuckyM5K10KNowOnly"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "27f33388628f",
@@ -4265,7 +4222,7 @@
           "url": "https://runsignup.com/Race/ME/Portland/RaceThroughMaineM5K10KNowOnly"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "ec3cf2377dca",
@@ -4317,7 +4274,7 @@
           "url": "https://runsignup.com/Race/MD/Annapolis/RaceThroughMarylandM5K10KNowOnly"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "45c556261110",
@@ -4369,7 +4326,7 @@
           "url": "https://runsignup.com/Race/MI/Lansing/RaceThroughMichiganM5K10KNowOnly"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "143d4f9b3310",
@@ -4421,7 +4378,7 @@
           "url": "https://runsignup.com/Race/MN/StPaul/RaceThroughMinnesotaM5K10KNowOnly"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "d5226c8197e3",
@@ -4473,7 +4430,7 @@
           "url": "https://runsignup.com/Race/MS/Jackson/RaceThroughMississippiM5K10KNowOnly"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "7deca4988c7f",
@@ -4525,7 +4482,7 @@
           "url": "https://runsignup.com/Race/MO/KansasCity/RaceThroughMissouriM5K10KNowOnly"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "0203733f8bbb",
@@ -4577,7 +4534,7 @@
           "url": "https://runsignup.com/Race/MT/Billings/RaceThroughMontanaM5K10KNowOnly"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "4dc958b707f3",
@@ -4629,7 +4586,7 @@
           "url": "https://runsignup.com/Race/NE/Lincoln/RaceThroughNebraskaM5K10KNowOnly"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "a3ef75df303f",
@@ -4681,7 +4638,7 @@
           "url": "https://runsignup.com/Race/NV/LasVegas/RaceThroughNevadaM5K10KNowOnly"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "b8e991b3814d",
@@ -4733,7 +4690,7 @@
           "url": "https://runsignup.com/Race/NH/Concord/RaceThroughNewHampshireM5K10KNowOnly"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "55c4d16968ce",
@@ -4786,7 +4743,7 @@
           "url": "https://runsignup.com/Race/NJ/Trenton/RaceThroughNewJerseyM5K10KNowOnly"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "a127424ec703",
@@ -4838,7 +4795,7 @@
           "url": "https://runsignup.com/Race/NM/Albuquerque/RaceThroughNewMexicoM5K10KNowOnly"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "95ce86d6eb75",
@@ -4890,7 +4847,7 @@
           "url": "https://runsignup.com/Race/NY/NewYorkcity/RaceThroughNewYorkM5K10KNowOnly"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "dea0c9fc8250",
@@ -4942,7 +4899,7 @@
           "url": "https://runsignup.com/Race/NC/Ashville/RaceThroughNorthCarolinaM5K10KNowOnly"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "2b8014e5ee9e",
@@ -4994,7 +4951,7 @@
           "url": "https://runsignup.com/Race/ND/Bismark/RaceThroughNorthDakotaM5K10KNowOnly"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "b3e5581ad8a3",
@@ -5046,7 +5003,7 @@
           "url": "https://runsignup.com/Race/OH/Columbus/RaceThroughOhioM5K10KNowOnly"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "1a18583c7c29",
@@ -5098,7 +5055,7 @@
           "url": "https://runsignup.com/Race/OK/Tulsa/RaceThroughOklahomaM5K10KNowOnly"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "f8392f31e6b4",
@@ -5150,7 +5107,7 @@
           "url": "https://runsignup.com/Race/OR/Portland/RaceThroughOregonM5K10KNowOnly"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "6166130aee68",
@@ -5202,7 +5159,7 @@
           "url": "https://runsignup.com/Race/PA/Philadelphia/RaceThroughPennsylvaniaM5K10KNowOnly"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "689f5ba9525e",
@@ -5254,7 +5211,7 @@
           "url": "https://runsignup.com/Race/RI/Providence/RaceThroughRhodeIslandM5K10KNowOnly"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "7f41dccf82ec",
@@ -5306,7 +5263,7 @@
           "url": "https://runsignup.com/Race/SC/Columbia/RaceThroughSouthCarolinaM5K10KNowOnly"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "c5201bd0610b",
@@ -5358,7 +5315,7 @@
           "url": "https://runsignup.com/Race/SD/Pierre/RaceThroughSouthDakotaM5K10KNowOnly"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "0fff5777bc16",
@@ -5410,7 +5367,7 @@
           "url": "https://runsignup.com/Race/TN/Nashville/RaceThroughTennesseeM5K10KNowOnly"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "2d980ec1b7fe",
@@ -5462,7 +5419,7 @@
           "url": "https://runsignup.com/Race/UT/Provo/RaceThroughUtahM5K10KNowOnly"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "f1c6a25e35ec",
@@ -5514,7 +5471,7 @@
           "url": "https://runsignup.com/Race/VT/Montpelier/RaceThroughVermontM5K10KNowOnly"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "f1d82465130e",
@@ -5566,7 +5523,7 @@
           "url": "https://runsignup.com/Race/VA/Norfolk/RaceThroughVirginiaM5K10KNowOnly"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "594777948289",
@@ -5618,7 +5575,7 @@
           "url": "https://runsignup.com/Race/WA/Tacoma/RaceThroughWashingtonM5K10KNowOnly"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "1662304d1428",
@@ -5670,7 +5627,7 @@
           "url": "https://runsignup.com/Race/WV/Charleston/RaceThroughWestVirginiaM5K10KNowOnly"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "2375650e0b3a",
@@ -5722,7 +5679,7 @@
           "url": "https://runsignup.com/Race/WI/Milwaukee/RaceThroughWisconsinM5K10KNowOnly"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "9d2525241bbf",
@@ -5774,7 +5731,7 @@
           "url": "https://runsignup.com/Race/WY/Cheyenne/RaceThroughWyomingM5K10KNowOnly"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "8318e2138d0b",
@@ -5817,7 +5774,50 @@
           "url": "https://runsignup.com/Race/MA/AnyTown/VirtualFlutie5KForAutism2025"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
+    },
+    {
+      "id": "765042edf37d",
+      "name": "Virtual Houston Holiday Series",
+      "mode": "virtual",
+      "city": "Virtual",
+      "country": null,
+      "venue": null,
+      "startDate": "2026-02-14T12:00:00.000Z",
+      "endDate": "2026-12-19T12:00:00.000Z",
+      "distancesKm": [
+        5
+      ],
+      "distances": [
+        "5K"
+      ],
+      "fee": {
+        "min": 49.5,
+        "max": 49.5,
+        "currency": "USD",
+        "free": false
+      },
+      "isFree": false,
+      "deadline": null,
+      "registrationUrl": "https://runsignup.com/Race/TX/Cypress/VirtualHoustonHolidaySeries",
+      "website": null,
+      "medal": true,
+      "perks": [
+        "medal"
+      ],
+      "shipsToPakistan": "unknown",
+      "shippingNote": null,
+      "image": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-261146-1756141973.3612-0.bORjMv.jpg",
+      "organizer": "RunSignup",
+      "description": "The Houston Holiday Series is a 9-race series celebrating our favorite holidays: Valentine’s Day, St. Patrick’s Day, Easter/Earth Day, Cinco de Mayo, Memorial Day, Independence Day, Halloween, Thanksgiving, and Christmas. Join us and keep the celebration going all year long! This series is designed to keep you moving and motivated. Run individual races “à la carte” or commit to multiple events to ",
+      "status": "scheduled",
+      "sources": [
+        {
+          "name": "RunSignup",
+          "url": "https://runsignup.com/Race/TX/Cypress/VirtualHoustonHolidaySeries"
+        }
+      ],
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "5622be0524eb",
@@ -5859,7 +5859,7 @@
           "url": "https://allevents.in/islamabad/margalla-backyard-ultra-2026/200029386724721"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "c21de66e4707",
@@ -5903,7 +5903,7 @@
           "url": "https://islamabadrunwithus.com/event/view/islamabad-ultra-2026"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "4dab294d986d",
@@ -5939,7 +5939,7 @@
           "url": "https://sundaymarathon.com/marathon/3rd-lok-sahaita-marathon-2026"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "5c76d313dc68",
@@ -5964,12 +5964,7 @@
         "Half",
         "Marathon"
       ],
-      "fee": {
-        "min": 6000,
-        "max": 16000,
-        "currency": "PKR",
-        "free": false
-      },
+      "fee": null,
       "isFree": false,
       "deadline": null,
       "registrationUrl": "https://intralaps.com/km/karachimarathon",
@@ -5992,19 +5987,11 @@
           "url": "https://www.finishers.com/en/event/karachi-marathon"
         },
         {
-          "name": "Endorphins Running",
-          "url": "https://endorphinsrunning.com/races/karachi-karachi"
-        },
-        {
-          "name": "Endorphins Running",
-          "url": "https://endorphinsrunning.com/races/karachi-karachi/2027"
-        },
-        {
           "name": "Karachi Marathon (official)",
           "url": "https://www.karachimarathon.org/"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "fd65027d1507",
@@ -6053,7 +6040,7 @@
           "url": "https://islamabadrunwithus.com/event/view/islamabad-marathon-2027"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "ea495e5c5028",
@@ -6100,7 +6087,7 @@
           "url": "https://lahore-marathon.com/events/lahore-marathon-2026"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "860a8331f685",
@@ -6138,7 +6125,7 @@
           "url": "https://allevents.in/islamabad/margalla-trail-running-festival-2027/200029737093615"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "1946537b7636",
@@ -6176,7 +6163,7 @@
           "url": "https://allevents.in/islamabad/margalla-marathon-2027/200029948932402"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "5e26e8e233e0",
@@ -6208,7 +6195,7 @@
           "url": "https://allevents.in/islamabad/margalla-triathlon-2027/200030639546158"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "0da1ae0ffd29",
@@ -6258,7 +6245,7 @@
           "url": "https://virtualrunevent.com/products/may-the-miles-be-with-you-4-mile-virtual-challenge-2027"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "5cf6a71cb1e9",
@@ -6301,7 +6288,7 @@
           "url": "https://virtualrunevent.com/products/luck-of-the-irish-5k-virtual-race"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "43a7a7834bc8",
@@ -6353,7 +6340,7 @@
           "url": "https://virtualrunevent.com/products/race-alotl-for-the-axolotl-1m-5k-10k-13-1-26-2-benefits-world-wildlife-fund"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "3a5b512d6421",
@@ -6404,7 +6391,7 @@
           "url": "https://virtualrunevent.com/products/ultimate-running-challenge-digital-download-bundle"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "2682ffed32f5",
@@ -6456,7 +6443,7 @@
           "url": "https://virtualrunevent.com/products/believe-in-yourself-fairytale-carriage-1m-5k-10k-13-1-26-2"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "f1e286b2c2fa",
@@ -6508,7 +6495,7 @@
           "url": "https://virtualrunevent.com/products/dreams-into-plans-glitter-princess-virtual-race-1m-5k-10k-13-1-26-2"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "d80218d6fae5",
@@ -6559,7 +6546,7 @@
           "url": "https://virtualrunevent.com/products/full-moon-12-mile-virtual-challenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "e76096e079e4",
@@ -6599,7 +6586,7 @@
           "url": "https://virtualrunevent.com/products/groundhog-day-winter-or-spring-2-2-mile-virtual-challenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "8dd8f896c4f2",
@@ -6649,7 +6636,7 @@
           "url": "https://virtualrunevent.com/products/2027-international-womens-day-virtual-race-5k"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "218bcb3ba7ae",
@@ -6701,7 +6688,7 @@
           "url": "https://virtualrunevent.com/products/powered-by-pixie-dust-1m-5k-10k-13-1-26-2"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "06bf6e1d7c72",
@@ -6752,7 +6739,7 @@
           "url": "https://virtualrunevent.com/products/2027-race-4-love-valentines-day-virtual-race-5k"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "0b57253b7063",
@@ -6804,7 +6791,7 @@
           "url": "https://virtualrunevent.com/products/she-dreamed-it-she-chased-it-she-did-it-1m-5k-10k-13-1-26-2"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "096ae763c4a0",
@@ -6856,7 +6843,7 @@
           "url": "https://virtualrunevent.com/products/who-wants-to-race-for-autism-virtual-race"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "9f57eb456af0",
@@ -6906,7 +6893,7 @@
           "url": "https://virtualrunevent.com/products/2027-world-cancer-day-virtual-race-5k-cancer-awareness"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "b500e797dd13",
@@ -6950,7 +6937,7 @@
           "url": "https://virtualrunevent.com/products/2027-year-of-the-goat-lunar-new-year-virtual-challenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "63dc60885ed6",
@@ -7002,7 +6989,7 @@
           "url": "https://virtualrunevent.com/products/achilles-virtual-race-gods-warriors-series"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "7a3278604527",
@@ -7053,7 +7040,7 @@
           "url": "https://virtualrunevent.com/products/amazing-grace-virtual-race-christian-5k-walk-half-marathon-marathon"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "14650ef7d59c",
@@ -7094,7 +7081,7 @@
           "url": "https://adventure.mypacer.com/products/antarctica-ross-island-virtual-challenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "00bf1c418a7a",
@@ -7135,7 +7122,7 @@
           "url": "https://adventure.mypacer.com/products/athens-virtual-challenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "3c8f22c59e32",
@@ -7176,48 +7163,7 @@
           "url": "https://adventure.mypacer.com/products/bangkok-virtual-challenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
-    },
-    {
-      "id": "ffa58ae1ca35",
-      "name": "Barcelona Virtual Challenge",
-      "mode": "virtual",
-      "city": "Virtual",
-      "country": null,
-      "venue": null,
-      "startDate": null,
-      "endDate": null,
-      "distancesKm": [],
-      "distances": [],
-      "fee": {
-        "min": 29.99,
-        "max": 29.99,
-        "currency": "USD",
-        "free": false
-      },
-      "isFree": false,
-      "deadline": null,
-      "registrationUrl": "https://adventure.mypacer.com/products/barcelona-virtual-challenge",
-      "website": null,
-      "medal": true,
-      "perks": [
-        "medal",
-        "t-shirt",
-        "certificate"
-      ],
-      "shipsToPakistan": "yes",
-      "shippingNote": "worldwide shipping",
-      "image": "https://cdn.shopify.com/s/files/1/0268/4479/0865/products/Barcelona_banner.jpg?v=1762526749",
-      "organizer": "Pacer Virtual Races",
-      "description": "<!-- .pacer_desc { font-family: Helvetica Neue; } .pacer_desc .main_width { margin: 0 auto; } .pacer_desc .content_font { font-size: 16px; color: #3a3a3a; } .pacer_desc .section_title { text-align: center; font-weight: bold; font-size: 32px; } .pacer_desc .cp_list { margin-top: 50px; display: flex; background: rgba(196, 196, 196, 0.1); border-radius: 10px; padding: 54px 122px; } .pacer_desc .cp_it",
-      "status": "scheduled",
-      "sources": [
-        {
-          "name": "Pacer Virtual Races",
-          "url": "https://adventure.mypacer.com/products/barcelona-virtual-challenge"
-        }
-      ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "d6b20110a5cc",
@@ -7269,7 +7215,7 @@
           "url": "https://virtualrunevent.com/products/be-kind-to-your-mind-virtual-race-mental-health-awareness-run"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "c850b3c5ebe0",
@@ -7319,7 +7265,7 @@
           "url": "https://virtualrunevent.com/products/cairo-egypt-virtual-race-1m-5k-10k-more"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "42eb9be437d1",
@@ -7369,7 +7315,7 @@
           "url": "https://virtualrunevent.com/products/camellia-virtual-race-1m-5k-10k-more"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "93d34616bba3",
@@ -7410,7 +7356,7 @@
           "url": "https://adventure.mypacer.com/products/camino-de-santiago-virtual-challenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "4e4b4d173bdb",
@@ -7451,7 +7397,7 @@
           "url": "https://adventure.mypacer.com/products/cappadocia-virtual-challenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "084fc46b75aa",
@@ -7492,7 +7438,7 @@
           "url": "https://adventure.mypacer.com/products/chichen-itza-virtual-challenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "74f53124578f",
@@ -7542,7 +7488,7 @@
           "url": "https://virtualrunevent.com/products/chrysanthemum-virtual-race-2026"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "80babe18fc23",
@@ -7594,7 +7540,48 @@
           "url": "https://virtualrunevent.com/products/chupacabras-virtual-race-2026-cryptid-quest-series"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
+    },
+    {
+      "id": "131872c7e884",
+      "name": "Coffee Triangle Virtual Challenge",
+      "mode": "virtual",
+      "city": "Virtual",
+      "country": null,
+      "venue": null,
+      "startDate": null,
+      "endDate": null,
+      "distancesKm": [],
+      "distances": [],
+      "fee": {
+        "min": 33.99,
+        "max": 33.99,
+        "currency": "USD",
+        "free": false
+      },
+      "isFree": false,
+      "deadline": null,
+      "registrationUrl": "https://adventure.mypacer.com/products/coffee-triangle-virtual-challenge",
+      "website": null,
+      "medal": true,
+      "perks": [
+        "medal",
+        "t-shirt",
+        "certificate"
+      ],
+      "shipsToPakistan": "yes",
+      "shippingNote": "worldwide shipping",
+      "image": "https://cdn.shopify.com/s/files/1/0268/4479/0865/products/Colombia_banner.jpg?v=1762526740",
+      "organizer": "Pacer Virtual Races",
+      "description": "<!-- .pacer_desc { font-family: Helvetica Neue; } .pacer_desc .main_width { margin: 0 auto; } .pacer_desc .content_font { font-size: 16px; color: #3a3a3a; } .pacer_desc .section_title { text-align: center; font-weight: bold; font-size: 32px; } .pacer_desc .cp_list { margin-top: 50px; display: flex; background: rgba(196, 196, 196, 0.1); border-radius: 10px; padding: 54px 122px; } .pacer_desc .cp_it",
+      "status": "scheduled",
+      "sources": [
+        {
+          "name": "Pacer Virtual Races",
+          "url": "https://adventure.mypacer.com/products/coffee-triangle-virtual-challenge"
+        }
+      ],
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "a9a899b2e2be",
@@ -7643,7 +7630,7 @@
           "url": "https://virtualrunevent.com/products/dahlia-virtual-race-2026"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "67030b021126",
@@ -7684,7 +7671,7 @@
           "url": "https://adventure.mypacer.com/products/day-of-the-dead-virtual-race"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "bf575bc89add",
@@ -7725,7 +7712,7 @@
           "url": "https://adventure.mypacer.com/products/dubai-virtual-challenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "5d4ee7a0d221",
@@ -7775,7 +7762,7 @@
           "url": "https://virtualrunevent.com/products/earth-day-virtual-race"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "a0154e7a0653",
@@ -7818,7 +7805,7 @@
           "url": "https://adventure.mypacer.com/products/earth-virtual-race"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "525d588e4925",
@@ -7859,7 +7846,7 @@
           "url": "https://adventure.mypacer.com/products/easter-island-virtual-challenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "252a45849d72",
@@ -7900,7 +7887,7 @@
           "url": "https://adventure.mypacer.com/products/england-coast-to-coast-virtual-challenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "75cf34abe9ea",
@@ -7941,7 +7928,7 @@
           "url": "https://adventure.mypacer.com/products/everest-base-camp"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "8749e2104e6f",
@@ -7994,7 +7981,7 @@
           "url": "https://virtualrunevent.com/products/first-responders-virtual-race-honor-americas-heroes"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "ab4f9d0c121e",
@@ -8044,7 +8031,7 @@
           "url": "https://virtualrunevent.com/products/global-running-day-virtual-race-medal"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "a78a884a6d86",
@@ -8085,7 +8072,7 @@
           "url": "https://adventure.mypacer.com/products/the-grand-canyon-challenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "beebdd89a603",
@@ -8126,7 +8113,7 @@
           "url": "https://adventure.mypacer.com/products/great-ocean-walk-virtual-challenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "a70ba4e6ae67",
@@ -8177,7 +8164,7 @@
           "url": "https://virtualrunevent.com/products/happy-birthday-to-me-2027-virtual-race-5k"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "b51ba591ad0e",
@@ -8218,7 +8205,7 @@
           "url": "https://adventure.mypacer.com/products/haunted-cities-virtual-challenges-ii"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "43d8063dc987",
@@ -8259,7 +8246,7 @@
           "url": "https://adventure.mypacer.com/products/hawaii-honolulu-virtual-challenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "bf7c371d55f1",
@@ -8309,7 +8296,7 @@
           "url": "https://virtualrunevent.com/products/hercules-virtual-race-2026-gods-warriors-series-1m-5k-10k-13-1-26-2"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "6c7777ad29a1",
@@ -8350,7 +8337,7 @@
           "url": "https://adventure.mypacer.com/products/hollywood-virtual-challenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "06ff8929d8fa",
@@ -8391,7 +8378,7 @@
           "url": "https://adventure.mypacer.com/products/istanbul-virtual-challenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "2c1de95d402c",
@@ -8441,7 +8428,7 @@
           "url": "https://virtualrunevent.com/products/jersey-devil-virtual-race-cryptid-quest-series"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "8c106e8de0f8",
@@ -8482,7 +8469,7 @@
           "url": "https://adventure.mypacer.com/products/jordan-trail-virtual-challenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "eac31d1f12d3",
@@ -8525,7 +8512,7 @@
           "url": "https://adventure.mypacer.com/products/jupiter-virtual-race"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "04ee275dd7eb",
@@ -8575,7 +8562,7 @@
           "url": "https://virtualrunevent.com/products/kraken-virtual-race-cryptid-quest-series"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "577237b1d59e",
@@ -8616,7 +8603,7 @@
           "url": "https://adventure.mypacer.com/products/laugavegur-trail-virtual-challenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "5b565196ede8",
@@ -8665,7 +8652,7 @@
           "url": "https://virtualrunevent.com/products/loch-ness-legendary-depths-virtual-race-2026-cryptid-quest"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "bf6ba033b9f2",
@@ -8706,7 +8693,7 @@
           "url": "https://adventure.mypacer.com/products/london-virtual-challenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "8ee96e706299",
@@ -8756,7 +8743,7 @@
           "url": "https://virtualrunevent.com/products/london-virtual-race-2026-1m-5k-10k-13-1-26-2"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "caa7f274181d",
@@ -8807,7 +8794,7 @@
           "url": "https://virtualrunevent.com/products/lotus-rising-again-virtual-race"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "4d244d8678ba",
@@ -8848,7 +8835,7 @@
           "url": "https://adventure.mypacer.com/products/the-adventures-of-machu-picchu"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "4888a7d982f3",
@@ -8891,7 +8878,7 @@
           "url": "https://adventure.mypacer.com/products/mars-virtual-race"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "47acd1bbab9d",
@@ -8943,7 +8930,7 @@
           "url": "https://virtualrunevent.com/products/medusa-virtual-race-gods-warriors-series"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "da718674121c",
@@ -8995,7 +8982,7 @@
           "url": "https://virtualrunevent.com/products/memorial-day-virtual-race-1-mile-5k-10k-half-marathon-marathon"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "83fd8605e0af",
@@ -9038,7 +9025,7 @@
           "url": "https://adventure.mypacer.com/products/mercury-virtual-race"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "c098a9baa404",
@@ -9079,7 +9066,7 @@
           "url": "https://adventure.mypacer.com/products/mount-fuji-virtual-challenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "ebc02a9c233d",
@@ -9120,7 +9107,7 @@
           "url": "https://adventure.mypacer.com/products/the-kilimanjaro-mountain-challenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "e4caa3c45e0e",
@@ -9163,7 +9150,7 @@
           "url": "https://adventure.mypacer.com/products/neptune-virtual-race"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "bef1db75e031",
@@ -9213,7 +9200,7 @@
           "url": "https://virtualrunevent.com/products/new-york-city-virtual-race-1m-5k-10k-more"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "ed390e3a1d5f",
@@ -9254,7 +9241,7 @@
           "url": "https://adventure.mypacer.com/products/niagara-falls-virtual-challenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "60451abd6c59",
@@ -9307,7 +9294,7 @@
           "url": "https://virtualrunevent.com/products/odin-virtual-race-gods-warriors-series"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "10054df4bf99",
@@ -9348,7 +9335,7 @@
           "url": "https://adventure.mypacer.com/products/pacer-virtual-challenge-7-wonders-pack"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "e4a089069cd5",
@@ -9370,8 +9357,8 @@
         "36K"
       ],
       "fee": {
-        "min": 89.97,
-        "max": 89.97,
+        "min": 71.97,
+        "max": 71.97,
         "currency": "USD",
         "free": false
       },
@@ -9396,7 +9383,7 @@
           "url": "https://adventure.mypacer.com/products/starter-pack"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "3cbbd44074cd",
@@ -9437,7 +9424,7 @@
           "url": "https://adventure.mypacer.com/products/paris-virtual-challenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "75735c7c55f6",
@@ -9486,7 +9473,7 @@
           "url": "https://virtualrunevent.com/products/paris-virtual-race-2026-race-the-world-series"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "c51f8247cd51",
@@ -9539,7 +9526,7 @@
           "url": "https://virtualrunevent.com/products/pi-day-5k-2027-virtual-race-finisher-medal"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "f38ce6d62482",
@@ -9560,7 +9547,7 @@
       ],
       "fee": {
         "min": 26.99,
-        "max": 215.92,
+        "max": 151.14,
         "currency": "USD",
         "free": false
       },
@@ -9584,7 +9571,7 @@
           "url": "https://adventure.mypacer.com/products/planets-of-solar-system-pack"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "7535611eabb3",
@@ -9627,7 +9614,7 @@
           "url": "https://adventure.mypacer.com/products/pluto-virtual-race"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "85f8b99f7568",
@@ -9679,7 +9666,7 @@
           "url": "https://virtualrunevent.com/products/pour-yourself-a-cup-of-ambition-virtual-race"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "5338c10f2e5a",
@@ -9727,7 +9714,7 @@
           "url": "https://virtualrunevent.com/products/progress-doesnt-have-to-be-pretty-2027-virtual-race"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "d8dfc6795399",
@@ -9768,7 +9755,7 @@
           "url": "https://adventure.mypacer.com/products/pyramids-of-egypt-virtual-challenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "1e26104106be",
@@ -9818,7 +9805,7 @@
           "url": "https://virtualrunevent.com/products/race-to-remember-9-11-memorial-run-1m-5k-10k-13-1-26-2"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "fdaa9e753977",
@@ -9858,7 +9845,7 @@
           "url": "https://virtualrunevent.com/products/race-to-the-moon-2027"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "4dff84d07adc",
@@ -9899,7 +9886,7 @@
           "url": "https://adventure.mypacer.com/products/rio-de-janeiro-virtual-challenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "cc7ccefc2c0c",
@@ -9940,7 +9927,7 @@
           "url": "https://adventure.mypacer.com/products/rome-virtual-challenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "e61b6b73d935",
@@ -9989,7 +9976,7 @@
           "url": "https://virtualrunevent.com/products/rome-virtual-race-2026-race-the-world-series-1m-5k-10k-13-1-26-2"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "470b0fe7a37b",
@@ -10030,7 +10017,7 @@
           "url": "https://adventure.mypacer.com/products/route-66-virtual-challenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "4a0b131b7fb5",
@@ -10075,7 +10062,7 @@
           "url": "https://adventure.mypacer.com/products/route-of-don-quixote-virtual-challenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "e8e1aafd79f4",
@@ -10116,7 +10103,7 @@
           "url": "https://adventure.mypacer.com/products/santorini-virtual-challenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "629e709f6670",
@@ -10159,7 +10146,7 @@
           "url": "https://adventure.mypacer.com/products/saturn-virtual-race"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "c84859438cdd",
@@ -10212,7 +10199,7 @@
           "url": "https://virtualrunevent.com/products/silent-night-virtual-race-bible-race-series"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "b57569c3cd09",
@@ -10253,7 +10240,7 @@
           "url": "https://adventure.mypacer.com/products/silk-road-virtual-challenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "06de46e7764e",
@@ -10305,7 +10292,7 @@
           "url": "https://virtualrunevent.com/products/sole-sisters-virtual-race-2026-two-matching-medals-bibs"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "e4d7c256083f",
@@ -10354,7 +10341,7 @@
           "url": "https://virtualrunevent.com/products/sunflower-virtual-race-2026-language-of-flowers-series"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "5608cf182770",
@@ -10405,7 +10392,7 @@
           "url": "https://virtualrunevent.com/products/t-rex-virtual-race-prehistoric-miles-series"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "4c671faac32c",
@@ -10446,7 +10433,7 @@
           "url": "https://adventure.mypacer.com/products/taj-mahal-virtual-challenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "950da3c2c2c9",
@@ -10499,7 +10486,7 @@
           "url": "https://virtualrunevent.com/products/thanks-be-unto-god-virtual-race-bible-race-series"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "abfc3467e8e9",
@@ -10543,7 +10530,7 @@
           "url": "https://www.theconqueror.events/challenge/license/startrek"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "76b3378b8103",
@@ -10589,7 +10576,7 @@
           "url": "https://www.theconqueror.events/challenge/original/single/arcticcircle"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "bc7d3657508c",
@@ -10633,7 +10620,7 @@
           "url": "https://www.theconqueror.events/challenge/license/avengers"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "3fd64cfb01d8",
@@ -10677,7 +10664,7 @@
           "url": "https://www.theconqueror.events/challenge/license/harrypotter/wizardingchristmas"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "5bb3cd11bd92",
@@ -10721,7 +10708,7 @@
           "url": "https://www.theconqueror.events/challenge/original/single/claudemonet"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "953fb9f46e15",
@@ -10765,7 +10752,7 @@
           "url": "https://www.theconqueror.events/challenge/license/corpsebride"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "964eb3a1d418",
@@ -10809,7 +10796,7 @@
           "url": "https://www.theconqueror.events/challenge/original/group/dinosaurs"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "43a360dcc03c",
@@ -10853,7 +10840,7 @@
           "url": "https://www.theconqueror.events/challenge/original/single/fridakahlo"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "3c7c73f92963",
@@ -10897,7 +10884,7 @@
           "url": "https://www.theconqueror.events/challenge/license/harrypotter"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "f5140025c927",
@@ -10941,7 +10928,7 @@
           "url": "https://www.theconqueror.events/challenge/original/single/jesustrail"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "100027ed934d",
@@ -10985,7 +10972,7 @@
           "url": "https://www.theconqueror.events/challenge/license/jujutsukaisen"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "fee1db56c4b3",
@@ -11029,7 +11016,7 @@
           "url": "https://www.theconqueror.events/challenge/original/single/athens"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "977a88f97884",
@@ -11075,7 +11062,7 @@
           "url": "https://www.theconqueror.events/challenge/original/single/orientexpress"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "498792a96184",
@@ -11121,7 +11108,7 @@
           "url": "https://www.theconqueror.events/challenge/original/single/pandasofchina"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "3ff440868704",
@@ -11165,7 +11152,7 @@
           "url": "https://www.theconqueror.events/challenge/original/single/pariscatacombs"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "9cb893d3d5f7",
@@ -11209,7 +11196,7 @@
           "url": "https://www.theconqueror.events/challenge/license/starwars"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "65a5b0cb93ab",
@@ -11255,7 +11242,7 @@
           "url": "https://www.theconqueror.events/challenge/license/hobbit"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "8cb2e8d35162",
@@ -11301,7 +11288,7 @@
           "url": "https://www.theconqueror.events/challenge/license/lordoftherings"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "94b84763e56c",
@@ -11345,7 +11332,7 @@
           "url": "https://www.theconqueror.events/challenge/original/single/salemwitchtrials"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "685288229607",
@@ -11389,7 +11376,7 @@
           "url": "https://www.theconqueror.events/challenge/license/the-nightmare-before-christmas"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "302a38a22f6b",
@@ -11433,7 +11420,7 @@
           "url": "https://www.theconqueror.events/challenge/original/single/tokyo"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "197d4ecc78ea",
@@ -11479,7 +11466,7 @@
           "url": "https://www.theconqueror.events/challenge/original/group/vikings"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "cc93685a64f8",
@@ -11523,7 +11510,7 @@
           "url": "https://www.theconqueror.events/challenge/original/single/vangogh"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "a0e793ae13a6",
@@ -11564,7 +11551,7 @@
           "url": "https://adventure.mypacer.com/products/the-great-wall-virtual-challenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "754c5b6e8542",
@@ -11607,7 +11594,7 @@
           "url": "https://adventure.mypacer.com/products/the-moon-virtual-race"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "039efdb1dacb",
@@ -11653,7 +11640,7 @@
           "url": "https://adventure.mypacer.com/products/the-sun-virtual-race"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "768f05549303",
@@ -11703,7 +11690,7 @@
           "url": "https://virtualrunevent.com/products/the-waters-parted-virtual-race-2026-bible-race-series-1m-5k-10k-13-1-26-2"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "b98445b7dac7",
@@ -11755,7 +11742,7 @@
           "url": "https://virtualrunevent.com/products/thor-virtual-race-2026-1m-5k-10k-13-1-26-2-gods-warriors-series"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "ec0ee3281b94",
@@ -11796,7 +11783,7 @@
           "url": "https://adventure.mypacer.com/products/tokyo-virtual-challenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "864cad504fe9",
@@ -11848,7 +11835,7 @@
           "url": "https://virtualrunevent.com/products/tokyo-japan-virtual-race"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "5328e8a72aba",
@@ -11889,7 +11876,7 @@
           "url": "https://adventure.mypacer.com/products/tour-du-mont-blanc-virtual-challenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "86c2c1feb676",
@@ -11942,7 +11929,7 @@
           "url": "https://virtualrunevent.com/products/unhinged-and-feral-virtual-race-raccoon-1m-5k-10k-13-1-26-2"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "905018e47764",
@@ -11985,7 +11972,7 @@
           "url": "https://adventure.mypacer.com/products/uranus-virtual-race"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "73ed7df33305",
@@ -12028,7 +12015,7 @@
           "url": "https://adventure.mypacer.com/products/venus-virtual-race"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "a491fedd8160",
@@ -12078,7 +12065,7 @@
           "url": "https://virtualrunevent.com/products/virtual-run-events-vip-membership"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "f837f83e1a6d",
@@ -12128,7 +12115,7 @@
           "url": "https://virtualrunevent.com/products/watch-the-walls-fall-virtual-race-2026-bible-race-series-run"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "dd03b0330641",
@@ -12173,7 +12160,7 @@
           "url": "https://virtualrunevent.com/products/we-lost-our-cents-1-mile-virtual-race-2026-penny-run-medal"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "5ff17a898edb",
@@ -12224,7 +12211,7 @@
           "url": "https://virtualrunevent.com/products/wendigo-virtual-race-cryptid-quest-series"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "48885fcaa4b9",
@@ -12276,7 +12263,7 @@
           "url": "https://virtualrunevent.com/products/white-rose-grace-that-endures-virtual-race"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "ef6aee88f1cf",
@@ -12321,7 +12308,7 @@
           "url": "https://adventure.mypacer.com/products/flamingo-virtual-race"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "a3a9737e2902",
@@ -12366,7 +12353,7 @@
           "url": "https://adventure.mypacer.com/products/giant-panda-virtual-race"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "a3101b6276f5",
@@ -12411,7 +12398,7 @@
           "url": "https://adventure.mypacer.com/products/giraffe-virtual-race"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "67820ba0dbfb",
@@ -12456,7 +12443,7 @@
           "url": "https://adventure.mypacer.com/products/gorilla-virtual-race"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "8a49b0e8320e",
@@ -12501,7 +12488,7 @@
           "url": "https://adventure.mypacer.com/products/leopard-virtual-race"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "e78a14a356b8",
@@ -12546,7 +12533,7 @@
           "url": "https://adventure.mypacer.com/products/lion-virtual-race"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "34402c531417",
@@ -12591,7 +12578,7 @@
           "url": "https://adventure.mypacer.com/products/tiger-virtual-race"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "5fa47f1512ea",
@@ -12632,7 +12619,7 @@
           "url": "https://adventure.mypacer.com/products/wild-animals-pack"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "40ec405c5d8d",
@@ -12684,7 +12671,7 @@
           "url": "https://virtualrunevent.com/products/woolly-mammoth-virtual-race-prehistoric-miles-series"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "1a8aa2d74161",
@@ -12725,7 +12712,7 @@
           "url": "https://adventure.mypacer.com/products/yellowstone-national-park-virtual-challenge"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     },
     {
       "id": "c7483726a95c",
@@ -12776,7 +12763,7 @@
           "url": "https://virtualrunevent.com/products/yeti-frostbite-miles-virtual-race-2026-cryptid-quest-series"
         }
       ],
-      "lastChecked": "2026-12-03T07:10:20.440Z"
+      "lastChecked": "2026-12-04T07:53:16.724Z"
     }
   ]
 }
